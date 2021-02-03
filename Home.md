@@ -21,7 +21,7 @@ Version 2.50 is released, now uses a hybrid Python/PowerShell generator script t
 	* EA Desktop
 	* Ubisoft Connect
 
-I'm trying out Git Large File Storage (LFS) on this repo, after 20 days if it is unsuitable I'll find another solution for the large list size.
+I tried out Git Large File Storage (LFS) on this repo, it is unsuitable, I'll find another solution for the large list size.
 
 I'm considering splitting it into smaller lists (30MB each).
 
